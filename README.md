@@ -6,11 +6,11 @@ I am an independent security researcher. Over the years I have identified and re
 
 For the greater part of the past year my attention has rested on Google's current-generation Pixel devices. The work has entailed reverse engineering a good deal of the platform: the Samsung radio stack (presently under embargo), the IMS and RTP media handling, the Trusty trusted applications, the MediaTek M90 modem RIL and the Android telephony framework, among other quarters. Over that period I submitted ninety-five vulnerability reports to Google's Android and Google Devices Vulnerability Reward Programs, some ninety-five per cent of them accompanied by a working proof of concept.
 
-**In total, the programme has paid me $250 USD, in a single payment.**
+**In the course of a year the programme has paid me $250, awarded a further $5,000 for a report, and left a second $250, promised in writing a year ago, still uncredited.** This is an account of what sat between those figures, and of the waiting that filled the most of it.
 
-Let me say plainly at the outset that I bear Google no ill will. My own project, Box, began as a fork of their AI Edge Gallery; I have worked on it most days for a year, and Google have in turn drawn features from my fork back into their own. I also maintain Iris, a hardened fork of Chromium. A great deal of what I do rests on Google's work. This page concerns one thing only: what became of the security bugs I reported, in good faith, through their programme across twelve months.
+Let me say plainly at the outset that I bear Google no ill will. My own project, Box, began as a fork of their AI Edge Gallery; I have worked on it most days for a year, and Google have in turn drawn features from my fork back into their own. I also maintain Iris, a hardened fork of Chromium. A great deal of what I do rests on Google's work. This page is an account of a year spent within their programme, and of what became of the reports I filed, in good faith, across it.
 
-The same failure recurred in three forms.
+A year in the programme has its own rhythm. There are the genuine highs, when a report is confirmed and its fix can be watched shipping into the hands of every Pixel user, or when a reward at last lands as it should. There are the lows set against them. And between the two, filling the greater part of the calendar, there is the waiting: months at "Assigned", panels described as deliberating, determinations owed and deferred without a date. Three textures recurred often enough to be worth setting down.
 
 **Bugs were repaired after they had been closed.** For each closed report I drew the relevant binary from Google's current factory image and set the precise function the report named against it. Eight had been quietly repaired in shipped code: a bounds check, a permission or a validation step introduced at exactly the point I had marked as missing. Every one of the eight had first been closed as a "duplicate" or as "not a vulnerability". None was paid for, and none acknowledged. Two further findings have since been repaired in the QPR3 beta.
 
@@ -28,7 +28,7 @@ A brief reckoning before the detail. The rows overlap by their nature, a report 
 |---|---|
 | Reports filed to the Android and Google Devices VRP | 95 |
 | Filed with a working proof of concept | ~95% |
-| Paid | 1, for $250 USD |
+| Rewarded | $250 paid, and $5,000 awarded for a report |
 | Still open, marked "Assigned" | 10 |
 | Closed as a duplicate of an internal report I cannot view | 34 |
 | Repaired in shipped code after closure, unpaid and uncredited | 10 |
@@ -42,11 +42,17 @@ I set the thirty-four duplicates aside on their own terms. A duplicate is Google
 - **Two High severity reports, still "Assigned".** Google formally rated both as High. Neither has yet received a reward determination or a CVE. One of the two has already been repaired in shipped code three times over: in the QPR3 beta (DP11.261002.005) in October, in the **public November stable release** (CP4A.261105.040.D1, delivered to all Pixels on 10 November 2026), and again in the latest QPR3 beta (DP11.261030.003, of 12 November 2026). The ticket remains "Assigned", the reward field still empty.
 - **One Moderate report, still "Assigned".** Rated Moderate on 28 October. No reward determination.
 - **Ten findings repaired after closure.** Each was closed as a duplicate, infeasible or not a vulnerability, and later repaired in shipped code. Neither reward nor credit for any of them.
-- **Total received: $250 USD.**
+- **Rewards to date:** $250 paid, a further $5,000 awarded for a report and now in the course of collection, and $250 promised in writing a year ago that remains uncredited.
 
 Everything in the tables below is a **closed** report, and Google's wording is quoted directly from the issue tracker. I have deliberately withheld the technical particulars of the three reports that remain "Assigned", together with anything under active coordinated disclosure.
 
 Every report on this page is a closed ticket. Google's own position, as stated on these tickets, is that they neither grant nor deny permission to disclose, and that researchers are free to publish at their discretion. Nothing still under assessment, or under active coordinated disclosure, appears here.
+
+## When it worked, and the waiting either way
+
+Not all of it went wrong, and it would be a poor account that pretended otherwise. Reports were confirmed. Severities were raised. More than once I watched a fix I had described ship into a public build and reach every updated Pixel, which is the whole of what one hopes for in this work. And a reward, when the panel at last reached it, arrived in full: five thousand dollars for a single report, the determination settled only after months in which the ticket sat at "Assigned" and the figure was spoken of as resting with a panel, without a date.
+
+That delay is the third texture, and the one that coloured the rest. The waiting is not incidental to the programme; it is the greater part of the experience of it. A report is acknowledged within a day and rated within weeks, then held, often for months, while the determination to follow is called imminent and named at no point. The ninetieth day passes. One writes, and is thanked for one's patience. What follows below is the harder half of that year, set out report by report, read best against this: the same programme, on the same tickets, did in the end pay what it owed on one of them.
 
 ## How I checked
 
@@ -309,6 +315,8 @@ None of the vulnerabilities in this section has been remediated. They are set do
 - Repaired in shipped code, with neither reward nor credit: eight in the stable release and two in the QPR3 beta. Ten in all, each its own ticket.
 - Still present, having been closed for reasons the code contradicts: the tickets above, together with further Samsung and MediaTek reports submitted through the same programme.
 - Undetermined: a handful where a build or device mismatch, a missing partition or a stripped binary rendered the comparison unreliable. These are marked as such rather than guessed.
+
+Set end to end, that is the shape of a year: a reward that came in full and late, a second promised and still owing, eight silent repairs in the stable release and two more in beta, and through the middle of it a long waiting on determinations named at no fixed date. I set it down as a record rather than a grievance, so that a researcher weighing the same programme may know the shape of the waiting, and know too that it does, in the end, sometimes pay.
 
 ## Similar cases
 
